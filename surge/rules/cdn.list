@@ -1,7 +1,7 @@
 # Rules Merger - VPS edition
 # Name:    cdn
-# Updated: 2026-11-28T14:00:21Z
-# Total:   6772
+# Updated: 2026-11-29T14:00:20Z
+# Total:   6776
 
 DOMAIN,res-1.cdn.office.net
 DOMAIN,res-2.cdn.office.net
@@ -4884,6 +4884,7 @@ DOMAIN-SUFFIX,apache.uvigo.es
 DOMAIN-SUFFIX,apache.website-solution.net
 DOMAIN-SUFFIX,api-updates.orbstack.dev
 DOMAIN-SUFFIX,app-updates.agilebits.com
+DOMAIN-SUFFIX,apt.armbian.com
 DOMAIN-SUFFIX,apt.izzysoft.de
 DOMAIN-SUFFIX,apt.tetaneutral.net
 DOMAIN-SUFFIX,apt.xpipe.io
@@ -4910,6 +4911,7 @@ DOMAIN-SUFFIX,autoupdate.termius.com
 DOMAIN-SUFFIX,autoupdatesvc.delivery.autodesk.com
 DOMAIN-SUFFIX,az764295.vo.msecnd.net
 DOMAIN-SUFFIX,b2.mcarchive.net
+DOMAIN-SUFFIX,beta.armbian.com
 DOMAIN-SUFFIX,bigfiles.virustotal.com
 DOMAIN-SUFFIX,binaries.prisma.sh
 DOMAIN-SUFFIX,blizzard.gcdn.cloudn.co.kr
@@ -5509,6 +5511,7 @@ DOMAIN-SUFFIX,gimp.astra.in.ua
 DOMAIN-SUFFIX,gimp.ca
 DOMAIN-SUFFIX,gimp.ip-connect.info
 DOMAIN-SUFFIX,gimp.ip-connect.vn.ua
+DOMAIN-SUFFIX,github.armbian.com
 DOMAIN-SUFFIX,glua.ua.pt
 DOMAIN-SUFFIX,gnu.askapache.com
 DOMAIN-SUFFIX,gnu.c3sl.ufpr.br
@@ -6620,6 +6623,7 @@ DOMAIN-SUFFIX,s3.us-gov-west-1.amazonaws.com
 DOMAIN-SUFFIX,s3.us-west-1.amazonaws.com
 DOMAIN-SUFFIX,s3.us-west-2.amazonaws.com
 DOMAIN-SUFFIX,s3.yandex.net
+DOMAIN-SUFFIX,sbcmirror.org
 DOMAIN-SUFFIX,searchcpan.org
 DOMAIN-SUFFIX,security.debian.org
 DOMAIN-SUFFIX,security.ubuntu.com
