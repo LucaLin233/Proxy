@@ -1,7 +1,7 @@
 # Rules Merger - VPS edition
 # Name:    proxy
-# Updated: 2026-11-28T14:00:01Z
-# Total:   20169
+# Updated: 2026-11-30T14:00:01Z
+# Total:   20170
 
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -15669,6 +15669,7 @@ DOMAIN-SUFFIX,snapwebcams.com
 DOMAIN-SUFFIX,sndcdn.com
 DOMAIN-SUFFIX,snjulebu.com
 DOMAIN-SUFFIX,snk-corp.info
+DOMAIN-SUFFIX,snkesports.com
 DOMAIN-SUFFIX,snkplaymore.info
 DOMAIN-SUFFIX,snow.me
 DOMAIN-SUFFIX,snowcorp.com
