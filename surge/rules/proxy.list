@@ -1,7 +1,7 @@
 # Rules Merger - VPS edition
 # Name:    proxy
-# Updated: 2026-11-30T14:00:01Z
-# Total:   20170
+# Updated: 2026-12-01T14:00:02Z
+# Total:   20171
 
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -1060,6 +1060,7 @@ DOMAIN-SUFFIX,aliasvisualizationstudio.com
 DOMAIN-SUFFIX,aliaswavefront.com
 DOMAIN-SUFFIX,alibabacloud.com
 DOMAIN-SUFFIX,alibabacloud.com.hk
+DOMAIN-SUFFIX,alibabacloudsso.com
 DOMAIN-SUFFIX,alicloud.com
 DOMAIN-SUFFIX,alienware.biz
 DOMAIN-SUFFIX,alienware.com
