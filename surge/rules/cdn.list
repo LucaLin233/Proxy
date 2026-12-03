@@ -1,7 +1,7 @@
 # Rules Merger - VPS edition
 # Name:    cdn
-# Updated: 2026-11-29T14:00:20Z
-# Total:   6776
+# Updated: 2026-12-03T14:00:20Z
+# Total:   6780
 
 DOMAIN,res-1.cdn.office.net
 DOMAIN,res-2.cdn.office.net
@@ -1870,6 +1870,7 @@ DOMAIN-SUFFIX,fesdk.nexon.com
 DOMAIN-SUFFIX,ffzy888.com
 DOMAIN-SUFFIX,fiddle.fastly.dev
 DOMAIN-SUFFIX,fiddle.jshell.net
+DOMAIN-SUFFIX,file-paa.zoom.us
 DOMAIN-SUFFIX,file.ahu.moe
 DOMAIN-SUFFIX,file.izanm.org
 DOMAIN-SUFFIX,file.zoom.us
@@ -2444,6 +2445,7 @@ DOMAIN-SUFFIX,img.atom.com
 DOMAIN-SUFFIX,img.atwiki.jp
 DOMAIN-SUFFIX,img.badgesize.io
 DOMAIN-SUFFIX,img.biguz.net
+DOMAIN-SUFFIX,img.cf.47news.jp
 DOMAIN-SUFFIX,img.clerk.com
 DOMAIN-SUFFIX,img.community.ui.com
 DOMAIN-SUFFIX,img.connatix.com
@@ -5204,6 +5206,7 @@ DOMAIN-SUFFIX,download.cdp.bethesda.net
 DOMAIN-SUFFIX,download.clashverge.dev
 DOMAIN-SUFFIX,download.cnet.com
 DOMAIN-SUFFIX,download.cpuid.com
+DOMAIN-SUFFIX,download.cue.im
 DOMAIN-SUFFIX,download.cypress.io
 DOMAIN-SUFFIX,download.delta.chat
 DOMAIN-SUFFIX,download.dlsite.com
@@ -6271,6 +6274,7 @@ DOMAIN-SUFFIX,registry.terraform.io
 DOMAIN-SUFFIX,release.arcboxcdn.com
 DOMAIN-SUFFIX,release.runcloud.io
 DOMAIN-SUFFIX,releases.arc.net
+DOMAIN-SUFFIX,releases.astral.sh
 DOMAIN-SUFFIX,releases.claude.com
 DOMAIN-SUFFIX,releases.grapheneos.org
 DOMAIN-SUFFIX,releases.hashicorp.com
