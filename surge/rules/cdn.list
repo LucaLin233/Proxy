@@ -1,7 +1,7 @@
 # Rules Merger - VPS edition
 # Name:    cdn
-# Updated: 2026-12-03T14:00:20Z
-# Total:   6780
+# Updated: 2026-12-05T14:02:23Z
+# Total:   6781
 
 DOMAIN,res-1.cdn.office.net
 DOMAIN,res-2.cdn.office.net
@@ -1655,6 +1655,7 @@ DOMAIN-SUFFIX,devstreaming-cdn.apple.com
 DOMAIN-SUFFIX,dget.top
 DOMAIN-SUFFIX,dh-site.b-cdn.net
 DOMAIN-SUFFIX,digikeyassets.com
+DOMAIN-SUFFIX,digitalassets.tesla.com
 DOMAIN-SUFFIX,digitalhub.fifa.com
 DOMAIN-SUFFIX,dilcdn.com
 DOMAIN-SUFFIX,dims.apnews.com
