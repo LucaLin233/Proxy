@@ -1,7 +1,7 @@
 # Rules Merger - VPS edition
 # Name:    cdn
-# Updated: 2026-12-06T14:02:21Z
-# Total:   6785
+# Updated: 2026-12-09T14:00:20Z
+# Total:   6786
 
 DOMAIN,res-1.cdn.office.net
 DOMAIN,res-2.cdn.office.net
@@ -5310,6 +5310,7 @@ DOMAIN-SUFFIX,file.io
 DOMAIN-SUFFIX,filebin.net
 DOMAIN-SUFFIX,files.1drv.com
 DOMAIN-SUFFIX,files.ghostty.org
+DOMAIN-SUFFIX,files.vmpal.com
 DOMAIN-SUFFIX,files2.freedownloadmanager.org
 DOMAIN-SUFFIX,finkmirrors.net
 DOMAIN-SUFFIX,fnbuilds.services
