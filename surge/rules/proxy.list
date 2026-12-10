@@ -1,7 +1,7 @@
 # Rules Merger - VPS edition
 # Name:    proxy
-# Updated: 2026-12-06T14:00:41Z
-# Total:   20169
+# Updated: 2026-12-10T14:00:02Z
+# Total:   20171
 
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -70,8 +70,10 @@ DOMAIN,rsshub.umzzz.com
 DOMAIN,rsshub.woodland.cafe
 DOMAIN,rsshub2.asailor.org
 DOMAIN,scholar.google.cn
+DOMAIN,stdtime.gov.hk
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 DOMAIN,supercell.helpshift.com
+DOMAIN,time.hko.hk
 DOMAIN,ubisoft.siteintercept.qualtrics.com
 DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN,widgets.stripst.com
