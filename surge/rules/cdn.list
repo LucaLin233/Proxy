@@ -1,13 +1,12 @@
 # Rules Merger - VPS edition
 # Name:    cdn
-# Updated: 2026-12-09T14:00:20Z
-# Total:   6786
+# Updated: 2026-12-18T14:00:23Z
+# Total:   6782
 
 DOMAIN,res-1.cdn.office.net
 DOMAIN,res-2.cdn.office.net
 DOMAIN,res.cdn.office.net
 DOMAIN,statics.teams.cdn.office.net
-DOMAIN-SUFFIX,0x0.st
 DOMAIN-SUFFIX,1a-1791.com
 DOMAIN-SUFFIX,1passwordusercontent.ca
 DOMAIN-SUFFIX,1passwordusercontent.com
@@ -3688,7 +3687,6 @@ DOMAIN-SUFFIX,sdk.qikify.com
 DOMAIN-SUFFIX,sdk.snapkit.com
 DOMAIN-SUFFIX,sdk.split.io
 DOMAIN-SUFFIX,sdks.automizely.com
-DOMAIN-SUFFIX,sdx.microsoft.com
 DOMAIN-SUFFIX,seadn.io
 DOMAIN-SUFFIX,seal-newyork.bbb.org
 DOMAIN-SUFFIX,searchanise-ef84.kxcdn.com
@@ -4809,7 +4807,6 @@ DOMAIN-SUFFIX,xingcdn.com
 DOMAIN-SUFFIX,xlog.app
 DOMAIN-SUFFIX,xm-apps-static.com
 DOMAIN-SUFFIX,xnxx-cdn.com
-DOMAIN-SUFFIX,xp.apple.com
 DOMAIN-SUFFIX,xpaywalletcdn.azureedge.net
 DOMAIN-SUFFIX,xvideos-cdn.com
 DOMAIN-SUFFIX,y.yarn.co
@@ -5508,7 +5505,6 @@ DOMAIN-SUFFIX,ftpserv.tudelft.nl
 DOMAIN-SUFFIX,fuwamofu.com
 DOMAIN-SUFFIX,fw.gl-inet.com
 DOMAIN-SUFFIX,gamedownloads-rockstargames-com.akamaized.net
-DOMAIN-SUFFIX,gcr.io
 DOMAIN-SUFFIX,get.pixelexperience.org
 DOMAIN-SUFFIX,getcomposer.org
 DOMAIN-SUFFIX,ghcr.io
