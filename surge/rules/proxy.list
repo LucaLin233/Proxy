@@ -1,7 +1,7 @@
 # Rules Merger - VPS edition
 # Name:    proxy
-# Updated: 2026-12-20T14:00:02Z
-# Total:   20216
+# Updated: 2026-12-21T14:00:01Z
+# Total:   20222
 
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -7883,6 +7883,7 @@ DOMAIN-SUFFIX,gopetition.com
 DOMAIN-SUFFIX,gopivotal.com
 DOMAIN-SUFFIX,gopivotal.net
 DOMAIN-SUFFIX,goporngate.com
+DOMAIN-SUFFIX,goqsystem.com
 DOMAIN-SUFFIX,goragay.com
 DOMAIN-SUFFIX,gordonmoore.com
 DOMAIN-SUFFIX,goreforum.com
@@ -10694,6 +10695,7 @@ DOMAIN-SUFFIX,lordofultima.com
 DOMAIN-SUFFIX,lostbetsgames.com
 DOMAIN-SUFFIX,lotcrap.com
 DOMAIN-SUFFIX,louisvuitton.com
+DOMAIN-SUFFIX,lovableproject.com
 DOMAIN-SUFFIX,love4porn.com
 DOMAIN-SUFFIX,love6.tv
 DOMAIN-SUFFIX,love7.xyz
@@ -15377,6 +15379,7 @@ DOMAIN-SUFFIX,sgspt.buzz
 DOMAIN-SUFFIX,sh-xuxingda.com
 DOMAIN-SUFFIX,sh83.xyz
 DOMAIN-SUFFIX,shadbase.com
+DOMAIN-SUFFIX,shadcn.com
 DOMAIN-SUFFIX,shadeyouvpn.com
 DOMAIN-SUFFIX,shadowcomplex.com
 DOMAIN-SUFFIX,shadowlaunch.com
@@ -17484,6 +17487,7 @@ DOMAIN-SUFFIX,uygur.fc2web.com
 DOMAIN-SUFFIX,uymaarip.com
 DOMAIN-SUFFIX,v-av.com
 DOMAIN-SUFFIX,v.recipes
+DOMAIN-SUFFIX,v0.com
 DOMAIN-SUFFIX,v2.help
 DOMAIN-SUFFIX,v2.hysteria.network
 DOMAIN-SUFFIX,v2ex.co
@@ -17563,7 +17567,9 @@ DOMAIN-SUFFIX,veporn.com
 DOMAIN-SUFFIX,vepornhd.club
 DOMAIN-SUFFIX,veporno.net
 DOMAIN-SUFFIX,vercel-dns.com
+DOMAIN-SUFFIX,vercel-insights.com
 DOMAIN-SUFFIX,vercel-status.com
+DOMAIN-SUFFIX,vercel-storage.com
 DOMAIN-SUFFIX,vercel.blog
 DOMAIN-SUFFIX,vercel.com
 DOMAIN-SUFFIX,vercel.events
