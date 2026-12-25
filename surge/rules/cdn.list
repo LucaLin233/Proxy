@@ -1,7 +1,7 @@
 # Rules Merger - VPS edition
 # Name:    cdn
-# Updated: 2026-12-18T14:00:23Z
-# Total:   6782
+# Updated: 2026-12-25T14:00:24Z
+# Total:   6783
 
 DOMAIN,res-1.cdn.office.net
 DOMAIN,res-2.cdn.office.net
@@ -813,6 +813,7 @@ DOMAIN-SUFFIX,cdn.cloudcraft.co
 DOMAIN-SUFFIX,cdn.cmcmarkets.com
 DOMAIN-SUFFIX,cdn.cms-twdigitalassets.com
 DOMAIN-SUFFIX,cdn.cnn.com
+DOMAIN-SUFFIX,cdn.cnstrc.com
 DOMAIN-SUFFIX,cdn.cnx-software.com
 DOMAIN-SUFFIX,cdn.codeblackbelt.com
 DOMAIN-SUFFIX,cdn.comparitech.com
