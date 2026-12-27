@@ -1,7 +1,7 @@
 # Rules Merger - VPS edition
 # Name:    cdn
-# Updated: 2026-12-25T14:00:24Z
-# Total:   6783
+# Updated: 2026-12-27T14:00:22Z
+# Total:   6785
 
 DOMAIN,res-1.cdn.office.net
 DOMAIN,res-2.cdn.office.net
@@ -258,6 +258,7 @@ DOMAIN-SUFFIX,assets.cloudpilot.ai
 DOMAIN-SUFFIX,assets.cmcmarkets.com
 DOMAIN-SUFFIX,assets.codeguru.com
 DOMAIN-SUFFIX,assets.codepen.io
+DOMAIN-SUFFIX,assets.coderabbit.ai
 DOMAIN-SUFFIX,assets.coinbase.com
 DOMAIN-SUFFIX,assets.coingecko.com
 DOMAIN-SUFFIX,assets.context.ly
@@ -1750,6 +1751,7 @@ DOMAIN-SUFFIX,eep.io
 DOMAIN-SUFFIX,eggjs.org
 DOMAIN-SUFFIX,ehgt.org
 DOMAIN-SUFFIX,eightcha.com
+DOMAIN-SUFFIX,elfsightcdn.com
 DOMAIN-SUFFIX,els-cdn.com
 DOMAIN-SUFFIX,embed-audio.cnevids.com
 DOMAIN-SUFFIX,embed-cloudfront.wistia.com
@@ -2962,6 +2964,7 @@ DOMAIN-SUFFIX,media.infosec.exchange
 DOMAIN-SUFFIX,media.inhumanity.com
 DOMAIN-SUFFIX,media.invisioncic.com
 DOMAIN-SUFFIX,media.istockphoto.com
+DOMAIN-SUFFIX,media.jewelfeed.com
 DOMAIN-SUFFIX,media.karousell.com
 DOMAIN-SUFFIX,media.kit.com
 DOMAIN-SUFFIX,media.lantern.io
@@ -6048,7 +6051,6 @@ DOMAIN-SUFFIX,mirrors-ubuntu.behostings.com
 DOMAIN-SUFFIX,mirrors.accretive-networks.net
 DOMAIN-SUFFIX,mirrors.advancedhosters.com
 DOMAIN-SUFFIX,mirrors.ae-online.de
-DOMAIN-SUFFIX,mirrors.aliyun.com
 DOMAIN-SUFFIX,mirrors.arpnetworks.com
 DOMAIN-SUFFIX,mirrors.asnet.am
 DOMAIN-SUFFIX,mirrors.atlas.net.co
