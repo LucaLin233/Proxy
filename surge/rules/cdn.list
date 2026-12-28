@@ -1,7 +1,7 @@
 # Rules Merger - VPS edition
 # Name:    cdn
-# Updated: 2026-12-27T14:00:22Z
-# Total:   6785
+# Updated: 2026-12-28T14:00:27Z
+# Total:   6789
 
 DOMAIN,res-1.cdn.office.net
 DOMAIN,res-2.cdn.office.net
@@ -524,6 +524,7 @@ DOMAIN-SUFFIX,bestjavcdn.com
 DOMAIN-SUFFIX,betterstackcdn.com
 DOMAIN-SUFFIX,bftuvip.com
 DOMAIN-SUFFIX,bfzypic.com
+DOMAIN-SUFFIX,bgbstatic.com
 DOMAIN-SUFFIX,bgstatic.com
 DOMAIN-SUFFIX,bhl.scpwikicn.com
 DOMAIN-SUFFIX,biccam.com
@@ -960,6 +961,7 @@ DOMAIN-SUFFIX,cdn.javmiku.com
 DOMAIN-SUFFIX,cdn.jetboost.io
 DOMAIN-SUFFIX,cdn.jetphotos.com
 DOMAIN-SUFFIX,cdn.jitbit.com
+DOMAIN-SUFFIX,cdn.jjdsn.site
 DOMAIN-SUFFIX,cdn.joincommunity.xyz
 DOMAIN-SUFFIX,cdn.joinhoney.com
 DOMAIN-SUFFIX,cdn.jolipage.co
@@ -2465,6 +2467,7 @@ DOMAIN-SUFFIX,img.freepik.com
 DOMAIN-SUFFIX,img.fzf404.art
 DOMAIN-SUFFIX,img.gmo.jp
 DOMAIN-SUFFIX,img.gs
+DOMAIN-SUFFIX,img.gurenla.com
 DOMAIN-SUFFIX,img.haiwaikan.com
 DOMAIN-SUFFIX,img.hellofresh.com
 DOMAIN-SUFFIX,img.helpnetsecurity.com
@@ -4799,6 +4802,7 @@ DOMAIN-SUFFIX,www.pngmart.com
 DOMAIN-SUFFIX,www.s81c.com
 DOMAIN-SUFFIX,www.tbstat.com
 DOMAIN-SUFFIX,www.typescriptlang.org
+DOMAIN-SUFFIX,wwwfile.realtek.com
 DOMAIN-SUFFIX,wwwimages2.adobe.com
 DOMAIN-SUFFIX,xascdn.li
 DOMAIN-SUFFIX,xcdnpro.com
