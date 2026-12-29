@@ -1,7 +1,7 @@
 # Rules Merger - VPS edition
 # Name:    proxy
-# Updated: 2026-12-28T14:00:02Z
-# Total:   20269
+# Updated: 2026-12-29T14:00:02Z
+# Total:   20275
 
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -16113,6 +16113,7 @@ DOMAIN-SUFFIX,steelbrick.com
 DOMAIN-SUFFIX,steemit.com
 DOMAIN-SUFFIX,steezylist.com
 DOMAIN-SUFFIX,steganos.com
+DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,stellasora.global
 DOMAIN-SUFFIX,stepdaughter.love
 DOMAIN-SUFFIX,stepfamilyporn.com
@@ -17534,6 +17535,7 @@ DOMAIN-SUFFIX,v2.help
 DOMAIN-SUFFIX,v2.hysteria.network
 DOMAIN-SUFFIX,v2ex.co
 DOMAIN-SUFFIX,v2ex.com
+DOMAIN-SUFFIX,v2ex.pro
 DOMAIN-SUFFIX,v2fly.org
 DOMAIN-SUFFIX,v2ph.com
 DOMAIN-SUFFIX,v2ray.com
@@ -19295,12 +19297,14 @@ DOMAIN-SUFFIX,youtube
 DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube.co
+DOMAIN-SUFFIX,youtube.co.me
 DOMAIN-SUFFIX,youtube.com
 DOMAIN-SUFFIX,youtube.com.co
 DOMAIN-SUFFIX,youtube.com.hk
 DOMAIN-SUFFIX,youtube.hk
 DOMAIN-SUFFIX,youtube.me
 DOMAIN-SUFFIX,youtube.tv
+DOMAIN-SUFFIX,youtubebrandcast.com
 DOMAIN-SUFFIX,youtubecisco.com
 DOMAIN-SUFFIX,youtubeeducation.com
 DOMAIN-SUFFIX,youtubefanfest.com
@@ -19308,6 +19312,8 @@ DOMAIN-SUFFIX,youtubegaming.com
 DOMAIN-SUFFIX,youtubego.com
 DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,youtubemobilesupport.com
+DOMAIN-SUFFIX,youtubemusic.com
+DOMAIN-SUFFIX,youtubetv.com
 DOMAIN-SUFFIX,youversion.com
 DOMAIN-SUFFIX,youversionapi.com
 DOMAIN-SUFFIX,youwin.com
