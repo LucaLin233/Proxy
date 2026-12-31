@@ -1,7 +1,7 @@
 # Rules Merger - VPS edition
 # Name:    cdn
-# Updated: 2026-12-28T14:00:27Z
-# Total:   6789
+# Updated: 2026-12-31T14:00:21Z
+# Total:   6790
 
 DOMAIN,res-1.cdn.office.net
 DOMAIN,res-2.cdn.office.net
@@ -4681,6 +4681,7 @@ DOMAIN-SUFFIX,wall-ui-cdn.p.aws.economist.com
 DOMAIN-SUFFIX,walmartimages.com
 DOMAIN-SUFFIX,wandi-6402.kxcdn.com
 DOMAIN-SUFFIX,warnermediacdn.com
+DOMAIN-SUFFIX,watch.tableplus.com
 DOMAIN-SUFFIX,watchlycdn.com
 DOMAIN-SUFFIX,wcpstatic.microsoft.com
 DOMAIN-SUFFIX,wctour-images.worldchess.com
